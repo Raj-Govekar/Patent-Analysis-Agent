@@ -1,0 +1,28 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials and local Streamlit settings
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+!.env.example
+
+# Uploaded patent data and generated exports
+data/
+uploads/
+exports/
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+
+# User-specific saved company-name mappings
+.streamlit/company_name_corrections.json
